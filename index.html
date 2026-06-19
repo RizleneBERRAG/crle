@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRLE - Prestations de Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#333;
+    color:white;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:700;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d9d9d9;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:white;
+    color:#333;
+    padding:15px 30px;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#d9d9d9;
+}
+
+section{
+    padding:100px 20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#f5f5f5;
+    padding:30px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.about{
+    background:#f5f5f5;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-info{
+    margin-top:30px;
+    font-size:1.1rem;
+}
+
+form{
+    max-width:600px;
+    margin:40px auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    background:#333;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#555;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">CRLE</div>
+
+<ul>
+<li><a href="#accueil">Accueil</a></li>
+<li><a href="#evenementiel">Événementiel</a></li>
+<li><a href="#administratif">Administratif</a></li>
+<li><a href="#apropos">À propos</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="accueil">
+<div class="hero-content">
+<h1>CRLE</h1>
+<p>Prestations de services événementiels et administratifs</p>
+<a href="#contact" class="btn">Demander un devis</a>
+</div>
+</section>
+
+<section id="evenementiel">
+<div class="container">
+
+<h2 class="section-title">Prestations Événementielles</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Soirées en Bar</h3>
+<p>Organisation et accompagnement de vos événements en bar pour offrir une expérience unique à vos invités.</p>
+</div>
+
+<div class="card">
+<h3>Boîtes de Nuit</h3>
+<p>Gestion et coordination de soirées festives dans les établissements de nuit.</p>
+</div>
+
+<div class="card">
+<h3>Mariages</h3>
+<p>Un accompagnement personnalisé pour faire de votre mariage un moment inoubliable.</p>
+</div>
+
+<div class="card">
+<h3>Réceptions Privées</h3>
+<p>Anniversaires, réceptions et événements privés adaptés à vos besoins.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="administratif" class="about">
+<div class="container">
+
+<h2 class="section-title">Prestations Administratives</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Démarches Administratives</h3>
+<p>Accompagnement dans vos formalités administratives du quotidien.</p>
+</div>
+
+<div class="card">
+<h3>Rédaction de Courriers</h3>
+<p>Création et mise en forme de documents professionnels et administratifs.</p>
+</div>
+
+<div class="card">
+<h3>Gestion Documentaire</h3>
+<p>Classement, organisation et suivi de vos documents.</p>
+</div>
+
+<div class="card">
+<h3>Assistance Professionnelle</h3>
+<p>Support administratif pour indépendants, entrepreneurs et entreprises.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="apropos">
+<div class="container">
+
+<h2 class="section-title">À propos de CRLE</h2>
+
+<p style="text-align:center;max-width:800px;margin:auto;font-size:1.1rem;">
+CRLE accompagne particuliers et professionnels dans l'organisation d'événements
+ainsi que dans leurs besoins administratifs. Notre objectif est de proposer
+un service professionnel, réactif et personnalisé afin de simplifier votre
+quotidien et contribuer à la réussite de vos projets.
+</p>
+
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+
+<h2 class="section-title">Contact</h2>
+
+<p>Une question ? Un projet ? Contactez-nous dès maintenant.</p>
+
+<div class="contact-info">
+<p><strong>Téléphone :</strong> 06 51 39 67 40</p>
+<p><strong>Email :</strong> enzocrl00@gmail.com</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 CRLE - Tous droits réservés - 993 873 744 00011 </p>
+</footer>
+
+</body>
+</html>
